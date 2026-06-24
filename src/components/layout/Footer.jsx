@@ -136,7 +136,7 @@ export default function Footer() {
       <div className="border-t border-[#2A2A2A]">
         <div className="container-custom py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-muted text-xs font-mono tracking-wide">
-            © {year} IronPulse Fitness Studio. All rights reserved.
+           IronPulse Fitness Studio. &copy; {year} Designed by <a href="https://craftkoder.com" className="hover:text-neon-green transition-colors duration-200">CraftKoder</a>. All rights reserved.
           </p>
           <p className="text-[#444] text-xs font-mono">
             742 Ocean View Blvd, Miami, FL · ⚠️ Demo Data Only
